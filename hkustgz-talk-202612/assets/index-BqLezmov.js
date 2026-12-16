@@ -4,7 +4,7 @@
     <h1>Simulating Complex Physical Behaviors<br>in Real Time</h1>
     <h2>From <span class="title-lego">LEGO Assembly</span> to <span class="title-grinding">Robotic Grinding</span></h2>
     <p class="presenter">Haowei Wen</p>
-    <p class="affiliations">Robotics Institute, Carnegie Mellon University</p>
+    <p class="affiliations">Intelligent Control Lab, Robotics Institute, Carnegie Mellon University</p>
   </div>
 
   <div class="title-images">
